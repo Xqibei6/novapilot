@@ -1,0 +1,275 @@
+{
+  "dataset": "d6ed37373bcf4767388c908ffa971860d0f1039f7145bdf75421c71391420cc9",
+  "documents": 100,
+  "queries": 300,
+  "embedding": "BAAI/bge-large-zh-v1.5",
+  "dimensions": 1024,
+  "python": "3.12.13",
+  "os": "Windows",
+  "versions": {
+    "faiss-cpu": "1.16.1",
+    "jieba": "0.42.1",
+    "rank-bm25": "0.2.2",
+    "numpy": "2.2.6"
+  },
+  "seed": 42,
+  "rounds": 3,
+  "local": {
+    "off": {
+      "n": 900,
+      "mean_ms": 10.1254,
+      "p50_ms": 9.7372,
+      "p95_ms": 13.5323
+    },
+    "on": {
+      "n": 900,
+      "mean_ms": 1.3316,
+      "p50_ms": 1.2788,
+      "p95_ms": 1.9365
+    },
+    "first_snapshot_ms": 9.6207,
+    "chunks": 100,
+    "top5_matches": 900
+  },
+  "replicated": {
+    "off": {
+      "n": 60,
+      "mean_ms": 77.4756,
+      "p50_ms": 76.0806,
+      "p95_ms": 91.2291
+    },
+    "on": {
+      "n": 60,
+      "mean_ms": 2.8986,
+      "p50_ms": 2.9116,
+      "p95_ms": 4.0064
+    },
+    "first_snapshot_ms": 73.3442,
+    "chunks": 1000,
+    "top5_matches": 60
+  },
+  "original": {
+    "n": 300,
+    "mean_ms": 8.8682,
+    "p50_ms": 8.44,
+    "p95_ms": 11.0706,
+    "top5_matches": 300
+  },
+  "reranker": "BAAI/bge-reranker-v2-m3",
+  "rerank_api": {
+    "n": 300,
+    "mean_ms": 532.775,
+    "p50_ms": 491.3615,
+    "p95_ms": 693.8476
+  },
+  "metrics": {
+    "vector": {
+      "all": {
+        "n": 300,
+        "hit@1": 0.783333,
+        "recall@3": 0.833333,
+        "recall@5": 0.858333,
+        "precision@5": 0.204667,
+        "mrr@5": 0.812556,
+        "ndcg@5": 0.822445,
+        "complete@5": 0.856667
+      },
+      "keyword": {
+        "n": 100,
+        "hit@1": 0.98,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@5": 0.99,
+        "ndcg@5": 0.992619,
+        "complete@5": 1.0
+      },
+      "natural": {
+        "n": 100,
+        "hit@1": 0.84,
+        "recall@3": 0.93,
+        "recall@5": 0.95,
+        "precision@5": 0.19,
+        "mrr@5": 0.887833,
+        "ndcg@5": 0.90365,
+        "complete@5": 0.95
+      },
+      "compare": {
+        "n": 50,
+        "hit@1": 1.0,
+        "recall@3": 0.98,
+        "recall@5": 0.99,
+        "precision@5": 0.396,
+        "mrr@5": 1.0,
+        "ndcg@5": 0.988202,
+        "complete@5": 0.98
+      },
+      "code": {
+        "n": 50,
+        "hit@1": 0.06,
+        "recall@3": 0.16,
+        "recall@5": 0.26,
+        "precision@5": 0.052,
+        "mrr@5": 0.119667,
+        "ndcg@5": 0.153933,
+        "complete@5": 0.26
+      }
+    },
+    "bm25": {
+      "all": {
+        "n": 300,
+        "hit@1": 0.616667,
+        "recall@3": 0.71,
+        "recall@5": 0.736667,
+        "precision@5": 0.178,
+        "mrr@5": 0.668333,
+        "ndcg@5": 0.677754,
+        "complete@5": 0.723333
+      },
+      "keyword": {
+        "n": 100,
+        "hit@1": 0.88,
+        "recall@3": 0.94,
+        "recall@5": 0.94,
+        "precision@5": 0.188,
+        "mrr@5": 0.906667,
+        "ndcg@5": 0.915237,
+        "complete@5": 0.94
+      },
+      "natural": {
+        "n": 100,
+        "hit@1": 0.1,
+        "recall@3": 0.25,
+        "recall@5": 0.31,
+        "precision@5": 0.062,
+        "mrr@5": 0.179167,
+        "ndcg@5": 0.211742,
+        "complete@5": 0.31
+      },
+      "compare": {
+        "n": 50,
+        "hit@1": 0.92,
+        "recall@3": 0.88,
+        "recall@5": 0.92,
+        "precision@5": 0.368,
+        "mrr@5": 0.951667,
+        "ndcg@5": 0.897326,
+        "complete@5": 0.84
+      },
+      "code": {
+        "n": 50,
+        "hit@1": 0.82,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@5": 0.886667,
+        "ndcg@5": 0.915237,
+        "complete@5": 1.0
+      }
+    },
+    "hybrid": {
+      "all": {
+        "n": 300,
+        "hit@1": 0.686667,
+        "recall@3": 0.821667,
+        "recall@5": 0.918333,
+        "precision@5": 0.216,
+        "mrr@5": 0.770444,
+        "ndcg@5": 0.803522,
+        "complete@5": 0.913333
+      },
+      "keyword": {
+        "n": 100,
+        "hit@1": 0.97,
+        "recall@3": 0.99,
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@5": 0.982,
+        "ndcg@5": 0.986487,
+        "complete@5": 1.0
+      },
+      "natural": {
+        "n": 100,
+        "hit@1": 0.34,
+        "recall@3": 0.6,
+        "recall@5": 0.82,
+        "precision@5": 0.164,
+        "mrr@5": 0.504,
+        "ndcg@5": 0.581748,
+        "complete@5": 0.82
+      },
+      "compare": {
+        "n": 50,
+        "hit@1": 0.98,
+        "recall@3": 0.95,
+        "recall@5": 0.97,
+        "precision@5": 0.388,
+        "mrr@5": 0.99,
+        "ndcg@5": 0.96414,
+        "complete@5": 0.94
+      },
+      "code": {
+        "n": 50,
+        "hit@1": 0.52,
+        "recall@3": 0.8,
+        "recall@5": 0.9,
+        "precision@5": 0.18,
+        "mrr@5": 0.660667,
+        "ndcg@5": 0.720521,
+        "complete@5": 0.9
+      }
+    },
+    "reranked": {
+      "all": {
+        "n": 300,
+        "hit@1": 0.966667,
+        "recall@3": 0.993333,
+        "recall@5": 0.993333,
+        "precision@5": 0.232,
+        "mrr@5": 0.98,
+        "ndcg@5": 0.983432,
+        "complete@5": 0.993333
+      },
+      "keyword": {
+        "n": 100,
+        "hit@1": 0.99,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@5": 0.995,
+        "ndcg@5": 0.996309,
+        "complete@5": 1.0
+      },
+      "natural": {
+        "n": 100,
+        "hit@1": 0.94,
+        "recall@3": 0.98,
+        "recall@5": 0.98,
+        "precision@5": 0.196,
+        "mrr@5": 0.96,
+        "ndcg@5": 0.965237,
+        "complete@5": 0.98
+      },
+      "compare": {
+        "n": 50,
+        "hit@1": 0.98,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@5": 0.99,
+        "ndcg@5": 0.992263,
+        "complete@5": 1.0
+      },
+      "code": {
+        "n": 50,
+        "hit@1": 0.96,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@5": 0.98,
+        "ndcg@5": 0.985237,
+        "complete@5": 1.0
+      }
+    }
+  }
+}

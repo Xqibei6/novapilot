@@ -1,0 +1,300 @@
+{"kind":"keyword","q":"事假提前多久","gold":["N101"]}
+{"kind":"natural","q":"家里临时有事要休一天，最迟哪天跟主管说？","gold":["N101"]}
+{"kind":"keyword","q":"病假补证期限","gold":["N102"]}
+{"kind":"natural","q":"看病后回到工位，医院开的条子几天内得给人事？","gold":["N102"]}
+{"kind":"compare","q":"事假和病假的申请材料与时间有什么区别？","gold":["N101","N102"]}
+{"kind":"code","q":"帮我找一下 N101","gold":["N101"]}
+{"kind":"keyword","q":"年假结转上限","gold":["N103"]}
+{"kind":"natural","q":"去年攒的带薪假今年最晚什么时候用完？","gold":["N103"]}
+{"kind":"keyword","q":"调休何时失效","gold":["N104"]}
+{"kind":"natural","q":"周末多干的几个小时换休息，能留到哪个季度？","gold":["N104"]}
+{"kind":"compare","q":"年假与加班换休各自能保留多久？","gold":["N103","N104"]}
+{"kind":"code","q":"查询条款 N104","gold":["N104"]}
+{"kind":"keyword","q":"上班漏打卡","gold":["N105"]}
+{"kind":"natural","q":"人到了公司但没刷脸，这月还能补几回记录？","gold":["N105"]}
+{"kind":"keyword","q":"外勤签到材料","gold":["N106"]}
+{"kind":"natural","q":"早上直接去甲方现场，怎么证明我出勤了？","gold":["N106"]}
+{"kind":"compare","q":"漏刷上班卡和在客户现场签到分别怎么登记？","gold":["N105","N106"]}
+{"kind":"code","q":"编号 N105 的要求是什么？","gold":["N105"]}
+{"kind":"keyword","q":"转正答辩资料","gold":["N107"]}
+{"kind":"natural","q":"刚入职的考察期快结束了，要准备哪两样东西参加评审？","gold":["N107"]}
+{"kind":"keyword","q":"内部转岗门槛","gold":["N108"]}
+{"kind":"natural","q":"想换到别的组工作，至少得在现在的位置干多久？","gold":["N108"]}
+{"kind":"compare","q":"转正评审和内部换岗各有什么时间条件？","gold":["N107","N108"]}
+{"kind":"code","q":"查 N108 对应的规定","gold":["N108"]}
+{"kind":"keyword","q":"离职设备签收","gold":["N109"]}
+{"kind":"natural","q":"辞职时电脑交完后找谁确认？","gold":["N109"]}
+{"kind":"keyword","q":"实习证明领取","gold":["N110"]}
+{"kind":"natural","q":"学生做完这段短期工作，多久能拿到学校要的凭据？","gold":["N110"]}
+{"kind":"compare","q":"正式员工离职和学生实习结束各由谁确认？","gold":["N109","N110"]}
+{"kind":"code","q":"具体解释一下 N109","gold":["N109"]}
+{"kind":"keyword","q":"新人领工牌","gold":["N111"]}
+{"kind":"natural","q":"第一天报到还没门卡，到哪儿拿过渡用的证件？","gold":["N111"]}
+{"kind":"keyword","q":"门禁卡补办费","gold":["N112"]}
+{"kind":"natural","q":"脖子上挂的员工证找不到了，再做一张贵吗？","gold":["N112"]}
+{"kind":"compare","q":"新员工首次领卡和丢失补卡如何办理？","gold":["N111","N112"]}
+{"kind":"code","q":"帮我找一下 N112","gold":["N112"]}
+{"kind":"keyword","q":"居家办公上限","gold":["N113"]}
+{"kind":"natural","q":"一个礼拜哪一天所有人都必须到公司？","gold":["N113"]}
+{"kind":"keyword","q":"异地办公审批","gold":["N114"]}
+{"kind":"natural","q":"回老家线上上班一周，该让哪个部门签字？","gold":["N114"]}
+{"kind":"compare","q":"居家办公和跨城市远程工作的天数限制有何不同？","gold":["N113","N114"]}
+{"kind":"code","q":"查询条款 N113","gold":["N113"]}
+{"kind":"keyword","q":"校招内推奖金","gold":["N115"]}
+{"kind":"natural","q":"介绍应届生进来，什么时候钱会打给我？","gold":["N115"]}
+{"kind":"keyword","q":"社招内推分期","gold":["N116"]}
+{"kind":"natural","q":"推荐的有经验同事已经上班了，剩下一半钱何时到账？","gold":["N116"]}
+{"kind":"compare","q":"校园和社会招聘的推荐费各在何时发放？","gold":["N115","N116"]}
+{"kind":"code","q":"编号 N116 的要求是什么？","gold":["N116"]}
+{"kind":"keyword","q":"内训讲师计费","gold":["N117"]}
+{"kind":"natural","q":"我给同事上课要讲多久才算一节？","gold":["N117"]}
+{"kind":"keyword","q":"外训结业材料","gold":["N118"]}
+{"kind":"natural","q":"公司送我去外面上课，回来交哪些学习成果？","gold":["N118"]}
+{"kind":"compare","q":"内部授课和外派培训有哪些时间要求？","gold":["N117","N118"]}
+{"kind":"code","q":"查 N117 对应的规定","gold":["N117"]}
+{"kind":"keyword","q":"体检预约月份","gold":["N119"]}
+{"kind":"natural","q":"公司每年安排的身体检查能让给家属吗？","gold":["N119"]}
+{"kind":"keyword","q":"健身补贴额度","gold":["N120"]}
+{"kind":"natural","q":"办了健身卡，三个月最多能找公司报多少钱？","gold":["N120"]}
+{"kind":"compare","q":"体检名额和健身报销是否能给别人用？","gold":["N119","N120"]}
+{"kind":"code","q":"具体解释一下 N120","gold":["N120"]}
+{"kind":"keyword","q":"国内机票改签","gold":["N121"]}
+{"kind":"natural","q":"去外省坐飞机，离起飞多久还能在线换班次？","gold":["N121"]}
+{"kind":"keyword","q":"国际航班升舱","gold":["N122"]}
+{"kind":"natural","q":"飞国外一路坐十小时，换舒服些的座位要谁点头？","gold":["N122"]}
+{"kind":"compare","q":"境内和跨国差旅的飞机舱位标准分别是什么？","gold":["N121","N122"]}
+{"kind":"code","q":"帮我找一下 N121","gold":["N121"]}
+{"kind":"keyword","q":"一线城市酒店限额","gold":["N123"]}
+{"kind":"natural","q":"在北上广深过夜，房费超过多少得自己掏？","gold":["N123"]}
+{"kind":"keyword","q":"普通城市合住","gold":["N124"]}
+{"kind":"natural","q":"去非一线地方出差，两位同事住一间可多报多少？","gold":["N124"]}
+{"kind":"compare","q":"一线和普通城市的差旅住宿上限各是多少？","gold":["N123","N124"]}
+{"kind":"code","q":"查询条款 N124","gold":["N124"]}
+{"kind":"keyword","q":"加班打车凭证","gold":["N125"]}
+{"kind":"natural","q":"晚上干到十点多叫车回家，除了发票还要什么？","gold":["N125"]}
+{"kind":"keyword","q":"机场接送支付","gold":["N126"]}
+{"kind":"natural","q":"赶飞机的车费要先自己付吗？","gold":["N126"]}
+{"kind":"compare","q":"晚间加班回家和去机场两种打车费用如何结算？","gold":["N125","N126"]}
+{"kind":"code","q":"编号 N125 的要求是什么？","gold":["N125"]}
+{"kind":"keyword","q":"出差预借比例","gold":["N127"]}
+{"kind":"natural","q":"出门办事前能先从财务领到预算的几成？","gold":["N127"]}
+{"kind":"keyword","q":"返程报账期限","gold":["N128"]}
+{"kind":"natural","q":"从外地回公司后，最晚哪天把路上的单据交上去？","gold":["N128"]}
+{"kind":"compare","q":"出差前借款与回程后核销各在何时办理？","gold":["N127","N128"]}
+{"kind":"code","q":"查 N128 对应的规定","gold":["N128"]}
+{"kind":"keyword","q":"专票抬头","gold":["N129"]}
+{"kind":"natural","q":"供应商问开抵扣票，除了公司全名还要给什么号码？","gold":["N129"]}
+{"kind":"keyword","q":"普票截图","gold":["N130"]}
+{"kind":"natural","q":"收到数码普通票据，截屏传到费用系统行吗？","gold":["N130"]}
+{"kind":"compare","q":"专用发票与电子普通发票各有什么提交要求？","gold":["N129","N130"]}
+{"kind":"code","q":"具体解释一下 N129","gold":["N129"]}
+{"kind":"keyword","q":"招待餐费人均","gold":["N131"]}
+{"kind":"natural","q":"请甲方吃饭每个人最多能花多少？","gold":["N131"]}
+{"kind":"keyword","q":"团建餐费结余","gold":["N132"]}
+{"kind":"natural","q":"组里上个月没聚会，这个月能把两次的钱一起花吗？","gold":["N132"]}
+{"kind":"compare","q":"招待客户和团队聚会的每人餐标相差多少？","gold":["N131","N132"]}
+{"kind":"code","q":"帮我找一下 N132","gold":["N132"]}
+{"kind":"keyword","q":"固定资产比价","gold":["N133"]}
+{"kind":"natural","q":"买台六千块的机器，要找几家卖家询价？","gold":["N133"]}
+{"kind":"keyword","q":"耗材到货日","gold":["N134"]}
+{"kind":"natural","q":"组里申请的纸和笔通常礼拜几送到？","gold":["N134"]}
+{"kind":"compare","q":"购置大额设备和日常耗材各走什么流程？","gold":["N133","N134"]}
+{"kind":"code","q":"查询条款 N133","gold":["N133"]}
+{"kind":"keyword","q":"纸质合同用印","gold":["N135"]}
+{"kind":"natural","q":"想给纸面协议敲公章，得带几份正本过去？","gold":["N135"]}
+{"kind":"keyword","q":"电子合同归档","gold":["N136"]}
+{"kind":"natural","q":"在线签完协议还要手动存进档案库吗？","gold":["N136"]}
+{"kind":"compare","q":"纸质与电子合同分别如何签署？","gold":["N135","N136"]}
+{"kind":"code","q":"编号 N136 的要求是什么？","gold":["N136"]}
+{"kind":"keyword","q":"对公付款批次","gold":["N137"]}
+{"kind":"natural","q":"供应商想周四拿到款，最晚何时把单子递给财务？","gold":["N137"]}
+{"kind":"keyword","q":"个人报销到账","gold":["N138"]}
+{"kind":"natural","q":"我自己垫的费用遇到放假，到账会提前还是推迟？","gold":["N138"]}
+{"kind":"compare","q":"对公转账和员工垫款报销分别何时打款？","gold":["N137","N138"]}
+{"kind":"code","q":"查 N137 对应的规定","gold":["N137"]}
+{"kind":"keyword","q":"国内寄件时间","gold":["N139"]}
+{"kind":"natural","q":"寄往外省的包裹每天几点有人来收？","gold":["N139"]}
+{"kind":"keyword","q":"国际快递申报","gold":["N140"]}
+{"kind":"natural","q":"给海外寄样品，面单上要用哪种语言写货物名？","gold":["N140"]}
+{"kind":"compare","q":"国内寄件和跨境寄件需要注意什么？","gold":["N139","N140"]}
+{"kind":"code","q":"具体解释一下 N140","gold":["N140"]}
+{"kind":"keyword","q":"小会议室释放","gold":["N141"]}
+{"kind":"natural","q":"约了个六人讨论间，开会晚到多久就没了？","gold":["N141"]}
+{"kind":"keyword","q":"报告厅申请","gold":["N142"]}
+{"kind":"natural","q":"给七十位同事举办分享会得提前多久交计划？","gold":["N142"]}
+{"kind":"compare","q":"小会议室和报告厅分别能坐多少人，提前多久订？","gold":["N141","N142"]}
+{"kind":"code","q":"帮我找一下 N141","gold":["N141"]}
+{"kind":"keyword","q":"访客通行码","gold":["N143"]}
+{"kind":"natural","q":"客户来园区找我，需要提前替他登记什么？","gold":["N143"]}
+{"kind":"keyword","q":"施工进场证件","gold":["N144"]}
+{"kind":"natural","q":"来装修的师傅要挂什么颜色的出入牌？","gold":["N144"]}
+{"kind":"compare","q":"普通访客与装修施工人员如何进入园区？","gold":["N143","N144"]}
+{"kind":"code","q":"查询条款 N144","gold":["N144"]}
+{"kind":"keyword","q":"停车月卡续期","gold":["N145"]}
+{"kind":"natural","q":"自己每天开车上班，月底还得重新办车位卡吗？","gold":["N145"]}
+{"kind":"keyword","q":"来宾停车减免","gold":["N146"]}
+{"kind":"natural","q":"客人开车过来能免掉多久的车费？","gold":["N146"]}
+{"kind":"compare","q":"员工和来访车辆的停车优惠分别怎么办？","gold":["N145","N146"]}
+{"kind":"code","q":"编号 N145 的要求是什么？","gold":["N145"]}
+{"kind":"keyword","q":"冰箱清理时间","gold":["N147"]}
+{"kind":"natural","q":"带的午饭没写名字，哪天晚上可能被扔掉？","gold":["N147"]}
+{"kind":"keyword","q":"微波炉限时","gold":["N148"]}
+{"kind":"natural","q":"在公司热饭，一次最长能转几分钟？","gold":["N148"]}
+{"kind":"compare","q":"存饭的冰箱和热饭的微波炉分别有什么使用要求？","gold":["N147","N148"]}
+{"kind":"code","q":"查 N148 对应的规定","gold":["N148"]}
+{"kind":"keyword","q":"图书续借次数","gold":["N149"]}
+{"kind":"natural","q":"借来的书一个月看不完，还能延长几次？","gold":["N149"]}
+{"kind":"keyword","q":"摄影器材归还","gold":["N150"]}
+{"kind":"natural","q":"借相机拍活动，交回时谁数镜头之类的东西？","gold":["N150"]}
+{"kind":"compare","q":"借书与借摄影设备的最长期限各是多久？","gold":["N149","N150"]}
+{"kind":"code","q":"具体解释一下 N149","gold":["N149"]}
+{"kind":"keyword","q":"笔记本换新年限","gold":["N151"]}
+{"kind":"natural","q":"工作用的便携电脑用了多久才有资格换一台？","gold":["N151"]}
+{"kind":"keyword","q":"显示器临时替换","gold":["N152"]}
+{"kind":"natural","q":"桌面那块屏幕坏了，借一块顶几天要付钱吗？","gold":["N152"]}
+{"kind":"compare","q":"办公电脑换新和显示屏维修的设备交接规则是什么？","gold":["N151","N152"]}
+{"kind":"code","q":"帮我找一下 N152","gold":["N152"]}
+{"kind":"keyword","q":"员工网络证书","gold":["N153"]}
+{"kind":"natural","q":"自己的办公本第一次连公司 WiFi 需要装什么？","gold":["N153"]}
+{"kind":"keyword","q":"访客网络口令","gold":["N154"]}
+{"kind":"natural","q":"客人昨天连网用的那串字符今天还能用吗？","gold":["N154"]}
+{"kind":"compare","q":"员工和来宾分别凭什么连接无线网？","gold":["N153","N154"]}
+{"kind":"code","q":"查询条款 N153","gold":["N153"]}
+{"kind":"keyword","q":"VPN 有效期","gold":["N155"]}
+{"kind":"natural","q":"在家连内网的授权最多能用几个月？","gold":["N155"]}
+{"kind":"keyword","q":"远程桌面空闲","gold":["N156"]}
+{"kind":"natural","q":"离开电脑半小时后远程窗口断了，里面的作业还在吗？","gold":["N156"]}
+{"kind":"compare","q":"虚拟专网授权时长和远程桌面闲置时长分别是多少？","gold":["N155","N156"]}
+{"kind":"code","q":"编号 N156 的要求是什么？","gold":["N156"]}
+{"kind":"keyword","q":"邮件附件大小","gold":["N157"]}
+{"kind":"natural","q":"给同事发个四十兆的文件，塞不进信箱怎么办？","gold":["N157"]}
+{"kind":"keyword","q":"网盘链接到期","gold":["N158"]}
+{"kind":"natural","q":"分享给别人的云端下载地址不设置的话能用多久？","gold":["N158"]}
+{"kind":"compare","q":"邮件大附件如何传递，网盘分享默认能维持多久？","gold":["N157","N158"]}
+{"kind":"code","q":"查 N157 对应的规定","gold":["N157"]}
+{"kind":"keyword","q":"黑白打印配额","gold":["N159"]}
+{"kind":"natural","q":"普通不带颜色的纸质输出每个月能打几张？","gold":["N159"]}
+{"kind":"keyword","q":"彩打审批页数","gold":["N160"]}
+{"kind":"natural","q":"做三十张带颜色的宣传页得先找谁同意？","gold":["N160"]}
+{"kind":"compare","q":"黑白与彩色打印的限额和审批有何差异？","gold":["N159","N160"]}
+{"kind":"code","q":"具体解释一下 N160","gold":["N160"]}
+{"kind":"keyword","q":"应用发布时间","gold":["N161"]}
+{"kind":"natural","q":"新版本通常在哪天几点推到正式环境？","gold":["N161"]}
+{"kind":"keyword","q":"回滚复盘期限","gold":["N162"]}
+{"kind":"natural","q":"新版本退回旧版本之后，多久以内要写事故总结？","gold":["N162"]}
+{"kind":"compare","q":"应用发布和回滚的时间安排有什么要求？","gold":["N161","N162"]}
+{"kind":"code","q":"帮我找一下 N161","gold":["N161"]}
+{"kind":"keyword","q":"全量备份保留数","gold":["N163"]}
+{"kind":"natural","q":"把整库都拷下来的副本最多能找到几期？","gold":["N163"]}
+{"kind":"keyword","q":"增量备份间隔","gold":["N164"]}
+{"kind":"natural","q":"只复制新增改动的任务一天跑几次？","gold":["N164"]}
+{"kind":"compare","q":"数据库全量和增量备份的频率与保留周期如何安排？","gold":["N163","N164"]}
+{"kind":"code","q":"查询条款 N164","gold":["N164"]}
+{"kind":"keyword","q":"一级故障响应","gold":["N165"]}
+{"kind":"natural","q":"最紧急的生产事故多久得有人接手？","gold":["N165"]}
+{"kind":"keyword","q":"二级故障处理","gold":["N166"]}
+{"kind":"natural","q":"生产问题定为次高优先级，当天需要拿出什么？","gold":["N166"]}
+{"kind":"compare","q":"一级与二级线上工单的首次响应时间差多少？","gold":["N165","N166"]}
+{"kind":"code","q":"编号 N165 的要求是什么？","gold":["N165"]}
+{"kind":"keyword","q":"开发日志保存","gold":["N167"]}
+{"kind":"natural","q":"上周在测试代码时输出的开发记录现在还能拉下来吗？","gold":["N167"]}
+{"kind":"keyword","q":"生产日志查询","gold":["N168"]}
+{"kind":"natural","q":"想看正式环境上周末的运行记录，申请里要写什么？","gold":["N168"]}
+{"kind":"compare","q":"开发和生产环境日志分别保存多久，怎样查看？","gold":["N167","N168"]}
+{"kind":"code","q":"查 N168 对应的规定","gold":["N168"]}
+{"kind":"keyword","q":"仓库默认可见性","gold":["N169"]}
+{"kind":"natural","q":"刚建的代码项目其他组的人能直接看到吗？","gold":["N169"]}
+{"kind":"keyword","q":"归档仓库解冻","gold":["N170"]}
+{"kind":"natural","q":"旧项目封存以后想再提交改动，谁来提申请？","gold":["N170"]}
+{"kind":"compare","q":"新建和归档后的代码仓库各有哪些权限限制？","gold":["N169","N170"]}
+{"kind":"code","q":"具体解释一下 N169","gold":["N169"]}
+{"kind":"keyword","q":"标准版人数限制","gold":["N171"]}
+{"kind":"natural","q":"基础付费套餐能把整个十二人小组都加进去吗？","gold":["N171"]}
+{"kind":"keyword","q":"专业版存储空间","gold":["N172"]}
+{"kind":"natural","q":"买高阶套餐每个协作空间有多大容量？","gold":["N172"]}
+{"kind":"compare","q":"标准订阅与专业订阅的人数和容量有什么差别？","gold":["N171","N172"]}
+{"kind":"code","q":"帮我找一下 N172","gold":["N172"]}
+{"kind":"keyword","q":"试用期数据保留","gold":["N173"]}
+{"kind":"natural","q":"免费体验结束没来得及买，半个月内资料还在吗？","gold":["N173"]}
+{"kind":"keyword","q":"付费到期操作","gold":["N174"]}
+{"kind":"natural","q":"年费忘了续，头一个星期还能改内容吗？","gold":["N174"]}
+{"kind":"compare","q":"试用到期和付费到期的缓冲期分别是几天？","gold":["N173","N174"]}
+{"kind":"code","q":"查询条款 N173","gold":["N173"]}
+{"kind":"keyword","q":"月付升级费用","gold":["N175"]}
+{"kind":"natural","q":"这个月用到一半想换贵的那档，剩下的日子怎么算钱？","gold":["N175"]}
+{"kind":"keyword","q":"年付降级生效","gold":["N176"]}
+{"kind":"natural","q":"年包想换便宜一档，什么时候能切过去？","gold":["N176"]}
+{"kind":"compare","q":"月付升级和年付降级各何时生效？","gold":["N175","N176"]}
+{"kind":"code","q":"编号 N176 的要求是什么？","gold":["N176"]}
+{"kind":"keyword","q":"个人导出格式","gold":["N177"]}
+{"kind":"natural","q":"我自己想把记录拿走，有哪两种文件能选？","gold":["N177"]}
+{"kind":"keyword","q":"企业批量导出权限","gold":["N178"]}
+{"kind":"natural","q":"想把整个组织的数据一起打个包，谁有这个权限？","gold":["N178"]}
+{"kind":"compare","q":"个人下载和企业批量导出的时间限制有哪些？","gold":["N177","N178"]}
+{"kind":"code","q":"查 N177 对应的规定","gold":["N177"]}
+{"kind":"keyword","q":"单文件恢复","gold":["N179"]}
+{"kind":"natural","q":"昨天不小心删了自己写的文档，要找管理员帮忙吗？","gold":["N179"]}
+{"kind":"keyword","q":"工作区找回","gold":["N180"]}
+{"kind":"natural","q":"整个协作空间误删了，一周内应该由谁求助？","gold":["N180"]}
+{"kind":"compare","q":"单个文件和整个工作区被删后各能恢复多久？","gold":["N179","N180"]}
+{"kind":"code","q":"具体解释一下 N180","gold":["N180"]}
+{"kind":"keyword","q":"发货前改址","gold":["N181"]}
+{"kind":"natural","q":"东西还在仓库，我已经换过一次收件地点还能再改吗？","gold":["N181"]}
+{"kind":"keyword","q":"发货后转寄费","gold":["N182"]}
+{"kind":"natural","q":"快递在路上了，改到另一处多出来的钱谁出？","gold":["N182"]}
+{"kind":"compare","q":"下单后发货前和发货后各怎么修改地址？","gold":["N181","N182"]}
+{"kind":"code","q":"帮我找一下 N181","gold":["N181"]}
+{"kind":"keyword","q":"同城当日达截止","gold":["N183"]}
+{"kind":"natural","q":"在本市下午四点买的东西几点以后才能收到？","gold":["N183"]}
+{"kind":"keyword","q":"跨省配送时效","gold":["N184"]}
+{"kind":"natural","q":"寄去外省比较偏的地方通常得多等几天？","gold":["N184"]}
+{"kind":"compare","q":"本地送货和外省普通配送大概各需多久？","gold":["N183","N184"]}
+{"kind":"code","q":"查询条款 N184","gold":["N184"]}
+{"kind":"keyword","q":"退货包装要求","gold":["N185"]}
+{"kind":"natural","q":"包裹收到了不想要，盒子和里面的小零件要留着吗？","gold":["N185"]}
+{"kind":"keyword","q":"换货寄出时间","gold":["N186"]}
+{"kind":"natural","q":"坏的那台寄回去之后，仓库几天内会发新的？","gold":["N186"]}
+{"kind":"compare","q":"退货和换货分别需要准备哪些物品或凭据？","gold":["N185","N186"]}
+{"kind":"code","q":"编号 N185 的要求是什么？","gold":["N185"]}
+{"kind":"keyword","q":"银行卡退款到账","gold":["N187"]}
+{"kind":"natural","q":"退回借记卡的钱最慢常规要等几个工作日？","gold":["N187"]}
+{"kind":"keyword","q":"余额退款使用","gold":["N188"]}
+{"kind":"natural","q":"退到站内钱包的钱能马上拿来再买吗？","gold":["N188"]}
+{"kind":"compare","q":"银行卡和账户余额两种退款方式到账要多久？","gold":["N187","N188"]}
+{"kind":"code","q":"查 N188 对应的规定","gold":["N188"]}
+{"kind":"keyword","q":"优惠券叠加","gold":["N189"]}
+{"kind":"natural","q":"赶上秒杀还能再用一张满减票吗？","gold":["N189"]}
+{"kind":"keyword","q":"积分抵扣比例","gold":["N190"]}
+{"kind":"natural","q":"买东西时攒的点数最多能抵掉总价的几成？","gold":["N190"]}
+{"kind":"compare","q":"优惠券、限时折扣和积分能否一起用？","gold":["N189","N190"]}
+{"kind":"code","q":"具体解释一下 N189","gold":["N189"]}
+{"kind":"keyword","q":"个人参观预约","gold":["N191"]}
+{"kind":"natural","q":"明天自己去看展今天得办什么手续？","gold":["N191"]}
+{"kind":"keyword","q":"团体讲解条件","gold":["N192"]}
+{"kind":"natural","q":"多少人组队看展才有资格请人带着讲？","gold":["N192"]}
+{"kind":"compare","q":"个人参观与团队参观分别要提前几天预约？","gold":["N191","N192"]}
+{"kind":"code","q":"帮我找一下 N192","gold":["N192"]}
+{"kind":"keyword","q":"周末课退费","gold":["N193"]}
+{"kind":"natural","q":"礼拜六的手工课明天就开了，不去的话能给朋友吗？","gold":["N193"]}
+{"kind":"keyword","q":"夜课补课","gold":["N194"]}
+{"kind":"natural","q":"工作日下班后那节课没赶上，可以拖到下个月再上吗？","gold":["N194"]}
+{"kind":"compare","q":"周末工作坊和工作日晚课缺席后分别怎么处理？","gold":["N193","N194"]}
+{"kind":"code","q":"查询条款 N193","gold":["N193"]}
+{"kind":"keyword","q":"样品押金","gold":["N195"]}
+{"kind":"natural","q":"借两个展示品参展得先交多少钱？","gold":["N195"]}
+{"kind":"keyword","q":"展位用电费用","gold":["N196"]}
+{"kind":"natural","q":"布展接电一天多少钱，排插谁提供？","gold":["N196"]}
+{"kind":"compare","q":"展台借样品和租电源分别怎么收费？","gold":["N195","N196"]}
+{"kind":"code","q":"编号 N196 的要求是什么？","gold":["N196"]}
+{"kind":"keyword","q":"纸档复印","gold":["N197"]}
+{"kind":"natural","q":"查老卷宗能把原件拿回办公室慢慢看吗？","gold":["N197"]}
+{"kind":"keyword","q":"电子档案水印","gold":["N198"]}
+{"kind":"natural","q":"从档案系统存到电脑的材料上会显示谁的名字？","gold":["N198"]}
+{"kind":"compare","q":"纸质档案和电子档案有哪些带出或下载限制？","gold":["N197","N198"]}
+{"kind":"code","q":"查 N197 对应的规定","gold":["N197"]}
+{"kind":"keyword","q":"普通失物保管","gold":["N199"]}
+{"kind":"natural","q":"在活动中心落了把伞，认领时要说清楚什么？","gold":["N199"]}
+{"kind":"keyword","q":"遗失证件领取","gold":["N200"]}
+{"kind":"natural","q":"看展把身份证落下了，应该去哪里认领？","gold":["N200"]}
+{"kind":"compare","q":"场馆内遗落普通物品和身份证件要分别去哪里找？","gold":["N199","N200"]}
+{"kind":"code","q":"具体解释一下 N200","gold":["N200"]}

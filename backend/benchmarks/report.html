@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NovaPilot · 中文检索评测</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f9;color:#172338;font:14px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1140px;margin:auto;padding:40px 28px 60px}
+header,.between,.controls,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.between{justify-content:space-between}header{border-bottom:1px solid #d7dce7;padding-bottom:18px;margin-bottom:26px}
+.brand{font-weight:800;font-size:18px;letter-spacing:-.5px}.brand b{background:#4138c9;color:white;display:inline-grid;place-items:center;border-radius:9px;width:32px;height:32px;margin-right:9px}
+small,.note,p{color:#56647a}small,.note{font-size:12px}p{margin:6px 0 18px}h1,h2{margin:0;line-height:1.4}h1{font-size:clamp(26px,3vw,36px);letter-spacing:-.6px}
+h2{font-size:18px}section{background:white;border:1px solid #dce1ec;border-radius:16px;margin-top:18px;padding:24px}
+button,input,select{font:inherit;color:inherit;border-radius:8px;border:1px solid #d8deea;background:white;padding:7px 12px;max-width:100%}
+button,select,summary{cursor:pointer}button:hover,summary:hover{color:#4138c9}button[aria-pressed=true]{background:#3029aa;border-color:#3029aa;color:white}
+nav{margin:20px 0 4px;gap:6px}nav button{font-size:13px}
+table{border-collapse:collapse;min-width:690px;width:100%;font-variant-numeric:tabular-nums;text-align:right}th,td{padding:12px 10px;border-bottom:1px solid #e9ecf2;white-space:nowrap}
+th{font-size:12px;color:#58627b;font-weight:500}th:first-child,td:first-child{text-align:left;padding-left:0}
+td:nth-child(3){font-weight:650}td:last-child{width:24%}.bar{height:9px;border-radius:4px;background:#eef1f7;overflow:hidden}.bar i{display:block;height:100%;background:#6861df}
+tr:last-child .bar i,.speed i{background:#07856f}.scroll{overflow:auto}.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.stat{font-size:26px;font-weight:700;color:#147564;letter-spacing:-.6px;margin-bottom:6px}.speed{display:grid;grid-template-columns:60px auto 115px;align-items:center;gap:10px;margin:10px 0;font-variant-numeric:tabular-nums}
+.speed span:last-child{text-align:right}.speed .off{background:#939eb4}.speed .bar{height:12px}
+.controls{margin:16px 0 10px}input{flex:1;min-width:150px}.controls small{margin-left:auto}
+details{border-top:1px solid #e2e6ef;padding:12px 0}summary{font-weight:550}summary small{display:inline-block;font-weight:400;margin-left:12px}
+mark{padding:2px 6px;background:#daf5eb;color:#066351;border-radius:4px}
+.order{display:grid;grid-template-columns:116px repeat(5,minmax(50px,1fr));max-width:625px;font-size:13px;margin:7px 0;gap:6px;align-items:center}
+.order span{text-align:center;background:#f2f4f9;padding:2px;border-radius:4px}.order .ok{background:#daf5eb;color:#065b4a;font-weight:bold}
+.foot{margin:22px 0;line-height:2}.ink{color:#352aa9;font-weight:600}
+@media(max-width:760px){.grid{grid-template-columns:1fr}section{padding:15px}main{padding:20px 12px}summary small{display:block;margin:4px 0}.order{min-width:450px}}
+</style></head>
+<body><main>
+<header><div class="brand"><b>N</b>NovaPilot</div><span class="note">中文检索评测　/　固定实验快照　/　不连接个人知识库</span></header>
+<h1>同一批问题，四种检索方案</h1>
+<p>100 篇虚构中文条款，300 个标注问题。每篇文档对应一个片段，50 道对比题各有两篇相关文档。</p>
+<section><div class="between"><h2>前五名能找全多少资料？</h2><span class="note" id="count"></span></div>
+<nav id="groups" aria-label="题型"></nav>
+<div class="scroll"><table><thead><tr><th>检索方案</th><th>首位命中率</th><th>Recall@5</th><th>MRR@5</th><th>nDCG@5</th><th>Recall@5 分布</th></tr></thead><tbody id="scores"></tbody></table></div>
+<p id="insight"></p>
+<div class="note">Recall@5 逐题计算前五名覆盖的相关资料比例，再取平均。首位命中率只看第一名。切换题型可查看局部差异，其他部分的延迟统计针对整批实验。</div></section>
+<section><div class="between"><h2>索引缓存能节省多少本地检索时间？</h2>
+<select id="percentile" aria-label="耗时分位数"><option value="p50_ms">P50 · 中位耗时</option><option value="p95_ms">P95 · 长尾耗时</option></select></div>
+<p>预计算查询向量，逐题随机安排缓存开关顺序。包含本机数据库查询与检索，不含网络、重排或生成回答。</p>
+<div class="grid" id="perf"></div>
+<div class="note" id="cost"></div></section>
+<section><h2>逐题核对</h2><p>展开问题查看前五名，绿色表示标注相关文档。筛选漏召回时，对比题只找到一份资料也算遗漏。</p>
+<div class="controls"><input type="search" id="filter" placeholder="搜索问题、条款编号或正文" aria-label="搜索评测题">
+<select id="miss" aria-label="按遗漏情况筛选"><option value="">所有结果</option><option value="vector">纯向量有遗漏</option><option value="bm25">BM25 有遗漏</option><option value="hybrid">混合检索有遗漏</option><option value="reranked">重排后仍有遗漏</option></select>
+<small id="found"></small></div>
+<div id="examples"></div><div class="between"><button id="prev">上一页</button><small id="page"></small><button id="next">下一页</button></div>
+</section>
+<div class="foot note" id="source"></div>
+</main>
+<script>
+const {stats,docs,rows}=/*DATA*/;
+const el=id=>document.getElementById(id),pct=x=>(100*x).toFixed(2)+'%',ms=x=>x.toFixed(2)+' ms';
+const kinds={all:'全部',keyword:'关键词',natural:'口语改写',code:'条款编号',compare:'两文档对比'};
+const modes={vector:'纯向量',bm25:'BM25',hybrid:'混合 RRF',reranked:'混合 + 重排'};
+const keys=Object.keys(modes);
+let selected='all',page=0;
+function make(tag,parent,label,cls){
+ const node=document.createElement(tag);
+ node.textContent=label??'';
+ if(cls)node.className=cls;
+ parent.append(node);return node;
+}
+function bar(parent,x,cls){
+ const b=make('div',parent,'','bar');
+ make('i',b,'',cls).style.width=pct(x);
+}
+for(const [k,v] of Object.entries(kinds)){
+ const b=make('button',el('groups'),v);b.dataset.k=k;
+ b.onclick=()=>{selected=k;page=0;quality();examples()};
+}
+function quality(){
+ for(const b of el('groups').children)b.setAttribute('aria-pressed',b.dataset.k===selected);
+ const table=el('scores');table.replaceChildren();
+ const scores=keys.map(k=>stats.metrics[k][selected]);
+ el('count').textContent=scores[0].n+' 个问题';
+ scores.forEach((s,i)=>{
+  const tr=make('tr',table);
+  for(const value of [modes[keys[i]],pct(s['hit@1']),pct(s['recall@5']),s['mrr@5'].toFixed(4),s['ndcg@5'].toFixed(4)])make('td',tr,value);
+  bar(make('td',tr),s['recall@5']);
+ });
+ const complete=s=>Math.round(s['complete@5']*s.n);
+ el('insight').textContent='前五名找全相关文档的问题数　'+scores.map((s,i)=>modes[keys[i]]+' '+complete(s)+' 题').join('　·　');
+}
+function perf(){
+ const p=el('perf'),field=el('percentile').value;p.replaceChildren();
+ for(const s of [stats.local,stats.replicated]){
+  const box=make('div',p);
+  make('small',box,s.chunks+' 片段'+(s===stats.replicated?'（复制扩容）':'')+' · '+s.top5_matches+' 次配对，排名全部一致');
+  make('div',box,'耗时降低 '+pct(1-s.on[field]/s.off[field]),'stat');
+  for(const k of ['off','on']){
+   const line=make('div',box,'','speed');make('span',line,k==='off'?'关缓存':'热缓存');bar(line,s[k][field]/s.off[field],k);make('span',line,ms(s[k][field]));
+  }
+ }
+ el('cost').textContent='每组条形长度以本组关缓存为基准。另测 300 次远程重排，'+field.slice(0,3).toUpperCase()+' 为 '+ms(stats.rerank_api[field])+'，采用每题 15 个候选、并发 2。';
+}
+function examples(){
+ const text=el('filter').value.trim().toLowerCase(),mode=el('miss').value;
+ const filtered=rows.filter(r=>(selected==='all'||r.kind===selected)&&(!mode||r.gold.some(id=>!r[mode].includes(id)))&&
+   (r.q+' '+r.gold.map(id=>docs[id]).join(' ')).toLowerCase().includes(text));
+ const total=Math.max(1,Math.ceil(filtered.length/8));
+ el('found').textContent='共 '+filtered.length+' 题';
+ el('page').textContent=(page+1)+' / '+total;
+ el('prev').disabled=page===0;el('next').disabled=page+1>=total;
+ const box=el('examples');box.replaceChildren();
+ if(!filtered.length)make('p',box,'当前条件下没有匹配问题。');
+ for(const r of filtered.slice(8*page,8*page+8)){
+  const item=make('details',box),s=make('summary',item,r.q);
+  make('small',s,kinds[r.kind]+' · '+r.gold.join(' / '));
+  for(const id of r.gold)make('p',item,docs[id]);
+  const scroll=make('div',item,'','scroll');
+  for(const k of keys){
+   const order=make('div',scroll,'','order');make('div',order,modes[k]);
+   for(const id of r[k])make('span',order,id,r.gold.includes(id)?'ok':'').title=docs[id];
+  }
+  const missing=r.gold.filter(id=>!r.pool.includes(id));
+  make('small',item,missing.length?'前 15 名候选缺少 '+missing.join('、')+'，重排无法补回。':'全部相关文档已进入前 15 名候选。');
+ }
+}
+el('filter').oninput=el('miss').onchange=()=>{page=0;examples()};
+el('prev').onclick=()=>{page--;examples()};el('next').onclick=()=>{page++;examples()};
+el('percentile').onchange=perf;
+el('source').textContent='向量模型 '+stats.embedding+'　·　重排模型 '+stats.reranker+'　·　Windows / Python '+stats.python+'。实验只评估文档检索，合成集成绩不能代表实际用户问答准确率。';
+quality();perf();examples();
+</script></body></html>
